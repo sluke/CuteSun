@@ -44,5 +44,5 @@ CuteSun 是一个为 Typecho 博客设计的萌系交互挂件插件。它完全
 ---
 
 **Author**: Sluke  
-**Version**: 1.0.0  
+**Version**: 1.1.0  
 **License**: MIT  
